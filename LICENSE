@@ -1,0 +1,25 @@
+Copyright (c) 2025 Shopline Commerce Pte. Ltd.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to use, copy, modify, merge, publish, distribute, sublicense, create derivative works, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+1. Scope of Use and Purpose (Shopper App Scenario)
+
+The rights granted under this License may be exercised solely to develop, enhance, and support code functionality provided by developers (“Developer Code Functionality”) for embedding by merchants (“Merchants”) into the corresponding pages of their Shopper App, so that such functionality is displayed within the Shopper App.
+
+Any person who modifies, merges, or otherwise creates derivative works based on the Software must do so with the objective of improving the functionality, user experience, and overall performance of the Developer Code Functionality within the Shopper App. Any use outside the foregoing scope is strictly prohibited.
+
+If any such new work is submitted or integrated into the Shopper App and/or related SHOPLINE platforms, the submitter agrees to comply with the terms of the SHOPLINE Open Platform Developer Agreement (https://developer.shopline.com/docsv2/ec20/3cv5d7wpfgr6a8z5/mq9aah59bp3tc3td).
+
+2. Attribution Requirements
+
+Any person who modifies, merges, or otherwise creates derivative works based on the Software must include a readable and conspicuous attribution in the new work.
+Any person who redistributes such new work must retain the original copyright notice in all copies or substantial portions of the Software, add their own copyright notice, and include a prominent statement indicating that they have made changes to the Software.
+
+3. Redistribution with This License
+
+Any person who redistributes the new work must provide a copy of this License to recipients of the new work.
+Additional or different license terms and conditions may be provided for the new work only to the extent they do not conflict with the conditions set out in this License.
+
+Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
